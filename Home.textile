@@ -1,0 +1,8 @@
+If you purchased Draw Cartoons from Google Play but seeing a message that says “License Check failed”, check if you have bought the app under the same account that you are using now. 
+
+Perhaps there is an issue with the Google Play app cache. Here is how you can fix it:
+1. Uninstall the Draw Cartoons app
+2. Go to Settings -> Apps, find Google Play Store, tap Storage -> Clear Data 
+3. Install Draw Cartoons again
+
+If these things didn’t help, write to drawingcartoonsltd+license@gmail.com and we will help
